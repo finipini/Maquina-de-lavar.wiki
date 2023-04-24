@@ -43,7 +43,10 @@ cards:
           - entity: sensor.kwh_lavagem_roupa
             name: Energia gasta ultima lavagem
           - entity: sensor.custo_lavagem_roupa
-            name: custo ultima lavagem```
+            name: custo ultima lavagem
+```
+
+
 
 
 Deve ser preciso editar os nomes das entidades!
