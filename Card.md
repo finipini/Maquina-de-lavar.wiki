@@ -46,4 +46,7 @@ cards:
             name: custo ultima lavagem```
 
 
+Deve ser preciso editar os nomes das entidades!
+
+
 
