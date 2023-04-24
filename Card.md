@@ -6,7 +6,7 @@ Para esse card uso components do hacs que têm de ter também:
 [Stack in card](https://github.com/custom-cards/stack-in-card)
 
 
-`yaml
+```yaml
 
 type: custom:stack-in-card
 title: null
@@ -43,7 +43,7 @@ cards:
           - entity: sensor.kwh_lavagem_roupa
             name: Energia gasta ultima lavagem
           - entity: sensor.custo_lavagem_roupa
-            name: custo ultima lavagem`
+            name: custo ultima lavagem```
 
 
 
